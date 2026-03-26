@@ -10,14 +10,14 @@ const contactCards = [
   {
     icon: MapPin,
     label: "Lokacija",
-    value: "Modračka BB, Živinice, BiH",
+    value: "Srebrenik, BiH",
     href: null,
   },
   {
     icon: Phone,
     label: "Telefon",
-    value: "035 831-656",
-    href: "tel:+38735831656",
+    value: "062 543 464",
+    href: "tel:+38762543464",
   },
   {
     icon: Clock,
@@ -39,14 +39,14 @@ export default function ContactSection() {
     <section
       id="kontakt"
       ref={sectionRef}
-      className="relative py-24 lg:py-32 bg-revolux-black overflow-hidden"
+      className="relative py-24 lg:py-32 bg-alu-dark overflow-hidden"
     >
       {/* Glow accent — top right */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            "radial-gradient(circle at top right, #0C337C 0%, transparent 40%)",
+            "radial-gradient(circle at top right, #143c5f 0%, transparent 40%)",
           opacity: 0.3,
         }}
       />
@@ -54,7 +54,7 @@ export default function ContactSection() {
       <div
         className="absolute bottom-0 left-0 w-72 h-72 pointer-events-none opacity-10"
         style={{
-          background: "radial-gradient(circle, #0C337C 0%, transparent 70%)",
+          background: "radial-gradient(circle, #143c5f 0%, transparent 70%)",
         }}
       />
       {/* Faint grid */}
@@ -79,7 +79,7 @@ export default function ContactSection() {
             className="flex flex-col gap-8"
           >
             {/* Badge */}
-            <span className="inline-flex w-fit items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase border border-revolux-blue/40 bg-revolux-blue/10 text-revolux-blue">
+            <span className="inline-flex w-fit items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase border border-alu-blue/40 bg-alu-blue/10 text-alu-blue">
               Kontakt
             </span>
 
@@ -88,15 +88,15 @@ export default function ContactSection() {
               <h2 className="text-5xl md:text-6xl font-black leading-[1.05] tracking-tight text-white">
                 Započnimo vaš
               </h2>
-              <h2 className="text-5xl md:text-6xl font-black leading-[1.05] tracking-tight text-revolux-blue mt-1">
+              <h2 className="text-5xl md:text-6xl font-black leading-[1.05] tracking-tight text-alu-blue mt-1">
                 projekat.
               </h2>
             </div>
 
             {/* Subtitle */}
             <p className="text-gray-400 text-base leading-relaxed max-w-md">
-              Spremni za novu dimenziju vašeg doma? Kontaktirajte nas za
-              besplatne konsultacije i ponudu.
+              Trebate kvalitetne aluminijske ograde, roletne ili nadstrešnice?
+              Kontaktirajte nas za besplatne konsultacije i ponudu.
             </p>
 
             {/* Contact cards */}
@@ -107,11 +107,11 @@ export default function ContactSection() {
                     <div
                       className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
                       style={{
-                        background: "rgba(12,51,124,0.15)",
-                        border: "1px solid rgba(12,51,124,0.25)",
+                        background: "rgba(20,60,95,0.15)",
+                        border: "1px solid rgba(20,60,95,0.25)",
                       }}
                     >
-                      <Icon size={18} className="text-revolux-blue" />
+                      <Icon size={18} className="text-alu-blue" />
                     </div>
                     <div>
                       <p className="text-gray-500 text-xs font-semibold uppercase tracking-widest mb-0.5">
@@ -132,7 +132,7 @@ export default function ContactSection() {
                       duration: 0.6,
                       ease: EASE,
                     }}
-                    className="group p-5 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm transition-all duration-300 hover:border-revolux-blue/50 hover:bg-white/8"
+                    className="group p-5 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm transition-all duration-300 hover:border-alu-blue/50 hover:bg-white/8"
                     style={{ cursor: href ? "pointer" : "default" }}
                   >
                     {href ? (
@@ -158,17 +158,17 @@ export default function ContactSection() {
           >
             <div
               className="w-full h-full rounded-3xl overflow-hidden"
-              style={{ border: "1px solid rgba(12,51,124,0.35)" }}
+              style={{ border: "1px solid rgba(20,60,95,0.35)" }}
             >
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11380.123456789!2d18.6490!3d44.4490!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475bfb123456789%3A0xabcdef1234567890!2s%C5%BDivinice%2C%20Bosnia%20and%20Herzegovina!5e0!3m2!1sen!2sba!4v1234567890!5m2!1sen!2sba"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d22656.86!2d18.4908!3d44.7089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475c9b1234567890%3A0xabcdef1234567890!2sSrebrenik%2C%20Bosnia%20and%20Herzegovina!5e0!3m2!1sen!2sba!4v1234567890!5m2!1sen!2sba"
                 width="100%"
                 height="100%"
                 style={{ border: 0, filter: "invert(90%) hue-rotate(180deg) saturate(0.8) brightness(0.85)", minHeight: "440px" }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="RevoluX lokacija — Živinice"
+                title="ALU LINE Systems — Srebrenik"
               />
             </div>
 
@@ -180,9 +180,8 @@ export default function ContactSection() {
               className="absolute bottom-5 left-5 z-10"
             >
               <a
-                href="#kontakt"
-                className="flex items-center gap-3 px-5 py-4 bg-revolux-blue text-white rounded-xl shadow-2xl shadow-revolux-blue/40 hover:bg-revolux-blue-light transition-all duration-300 group"
-                onClick={(e) => e.preventDefault()}
+                href="tel:+38762543464"
+                className="flex items-center gap-3 px-5 py-4 bg-alu-blue text-white rounded-xl shadow-2xl shadow-alu-blue/40 hover:bg-alu-light transition-all duration-300 group"
               >
                 <div>
                   <p className="text-xs text-white/60 font-medium">Besplatno</p>

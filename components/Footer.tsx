@@ -1,24 +1,24 @@
-import { Facebook } from "lucide-react";
+import { Phone } from "lucide-react";
 
 const quickLinks = [
   { label: "O nama", href: "#o-nama" },
-  { label: "Proizvodi", href: "#proizvodi" },
+  { label: "Usluge", href: "#usluge" },
   { label: "Galerija", href: "#galerija" },
   { label: "Kontakt", href: "#kontakt" },
 ];
 
 const services = [
-  "ALU Prozori",
-  "PVC Stolarija",
-  "Ulazna i Sobna Vrata",
-  "Klizni Sistemi",
+  "Aluminijske Ograde",
+  "Roletne (ALU & PVC)",
+  "Nadstrešnice",
+  "Balkonske Ograde",
 ];
 
 export default function Footer() {
   return (
     <footer
       className="relative border-t"
-      style={{ background: "#050505", borderColor: "rgba(255,255,255,0.05)" }}
+      style={{ background: "#060a10", borderColor: "rgba(255,255,255,0.05)" }}
     >
       {/* Main grid */}
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16">
@@ -28,27 +28,26 @@ export default function Footer() {
           <div className="flex flex-col gap-5">
             <div className="flex flex-col leading-none">
               <span className="text-2xl font-black tracking-widest text-white">
-                REVOLU<span className="text-revolux-blue">X</span>
+                ALU <span className="text-alu-blue">LINE</span>
               </span>
               <span className="text-[9px] font-medium tracking-[0.3em] text-white/25 mt-1">
-                FENSTER &amp; TÜREN
+                SYSTEMS
               </span>
             </div>
             <p className="text-gray-500 text-sm leading-relaxed max-w-xs">
-              Premium rješenja za fasadne otvore. Dizajn, izolacija i sigurnost
-              bez kompromisa.
+              Profesionalna ugradnja aluminijskih ograda, roletni i nadstrešnica.
+              Kvalitet i moderan dizajn bez kompromisa.
             </p>
-            {/* Social */}
+            {/* Phone */}
             <div className="flex items-center gap-3 mt-1">
               <a
-                href="https://www.facebook.com/profile.php?id=61585678103851"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="RevoluX Facebook"
-                className="w-9 h-9 rounded-xl flex items-center justify-center border border-white/10 text-white/40 hover:text-white hover:border-revolux-blue/60 hover:bg-revolux-blue/10 transition-all duration-300"
+                href="tel:+38762543464"
+                aria-label="ALU LINE Systems telefon"
+                className="w-9 h-9 rounded-xl flex items-center justify-center border border-white/10 text-white/40 hover:text-white hover:border-alu-blue/60 hover:bg-alu-blue/10 transition-all duration-300"
               >
-                <Facebook size={16} />
+                <Phone size={16} />
               </a>
+              <span className="text-gray-500 text-sm">062 543 464</span>
             </div>
           </div>
 
@@ -64,7 +63,7 @@ export default function Footer() {
                     href={href}
                     className="group flex items-center gap-2 text-gray-500 text-sm hover:text-white transition-colors duration-200"
                   >
-                    <span className="w-0 group-hover:w-3 h-px bg-revolux-blue transition-all duration-300 overflow-hidden" />
+                    <span className="w-0 group-hover:w-3 h-px bg-alu-blue transition-all duration-300 overflow-hidden" />
                     {label}
                   </a>
                 </li>
@@ -83,7 +82,7 @@ export default function Footer() {
                   <span className="group flex items-center gap-2 text-gray-500 text-sm cursor-default">
                     <span
                       className="w-1 h-1 rounded-full flex-shrink-0"
-                      style={{ background: "#0C337C", opacity: 0.6 }}
+                      style={{ background: "#143c5f", opacity: 0.6 }}
                     />
                     {service}
                   </span>
@@ -102,11 +101,11 @@ export default function Footer() {
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-gray-600 text-xs">
-            &copy; 2026 RevoluX d.o.o. Živinice. Sva prava zadržana.
+            &copy; 2026 ALU LINE Systems. Srebrenik. Sva prava zadržana.
           </p>
           <p className="text-gray-600 text-xs">
             Dizajnirano s{" "}
-            <span className="text-revolux-blue font-medium">preciznošću</span>.
+            <span className="text-alu-blue font-medium">preciznošću</span>.
           </p>
         </div>
       </div>

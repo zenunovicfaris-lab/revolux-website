@@ -26,7 +26,7 @@ export default function ScrollToTop() {
           transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
           onClick={scrollUp}
           aria-label="Scroll to top"
-          className="fixed bottom-8 right-8 z-50 w-12 h-12 rounded-full bg-revolux-blue text-white flex items-center justify-center shadow-lg shadow-revolux-blue/40 hover:bg-revolux-blue-light transition-colors duration-300"
+          className="fixed bottom-8 right-8 z-50 w-12 h-12 rounded-full bg-alu-blue text-white flex items-center justify-center shadow-lg shadow-alu-blue/40 hover:bg-alu-light transition-colors duration-300"
           whileHover={{
             scale: 1.12,
             boxShadow: "0 0 24px rgba(12,51,124,0.6), 0 8px 30px rgba(12,51,124,0.35)",

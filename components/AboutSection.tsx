@@ -3,14 +3,14 @@
 import { useRef } from "react";
 import Image from "next/image";
 import { motion, useInView } from "framer-motion";
-import { ShieldCheck, Thermometer, Gem } from "lucide-react";
+import { ShieldCheck, Ruler, Gem } from "lucide-react";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 const features = [
-  { icon: ShieldCheck, label: "Vrhunska Izolacija" },
-  { icon: Thermometer, label: "Premium Dizajn" },
-  { icon: Gem, label: "Dugotrajnost" },
+  { icon: ShieldCheck, label: "Vrhunski Materijali" },
+  { icon: Ruler, label: "Precizna Ugradnja" },
+  { icon: Gem, label: "Moderan Dizajn" },
 ];
 
 export default function AboutSection() {
@@ -25,24 +25,21 @@ export default function AboutSection() {
     >
       {/* Subtle background geometry */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        {/* Large faint circle top-right */}
         <div
           className="absolute -top-40 -right-40 w-[600px] h-[600px] rounded-full opacity-[0.035]"
-          style={{ background: "radial-gradient(circle, #0C337C 0%, transparent 70%)" }}
+          style={{ background: "radial-gradient(circle, #143c5f 0%, transparent 70%)" }}
         />
-        {/* Grid pattern bottom-left */}
         <div
           className="absolute bottom-0 left-0 w-96 h-96 opacity-[0.025]"
           style={{
             backgroundImage:
-              "linear-gradient(rgba(12,51,124,1) 1px, transparent 1px), linear-gradient(90deg, rgba(12,51,124,1) 1px, transparent 1px)",
+              "linear-gradient(rgba(20,60,95,1) 1px, transparent 1px), linear-gradient(90deg, rgba(20,60,95,1) 1px, transparent 1px)",
             backgroundSize: "40px 40px",
           }}
         />
-        {/* Thin diagonal accent line */}
         <div
           className="absolute top-0 right-1/3 w-px h-full opacity-[0.06]"
-          style={{ background: "linear-gradient(to bottom, transparent, #0C337C 40%, transparent)" }}
+          style={{ background: "linear-gradient(to bottom, transparent, #143c5f 40%, transparent)" }}
         />
       </div>
 
@@ -57,32 +54,32 @@ export default function AboutSection() {
             className="flex flex-col gap-7"
           >
             {/* Badge */}
-            <span className="inline-flex w-fit items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase border border-revolux-blue/30 bg-revolux-blue/5 text-revolux-blue">
+            <span className="inline-flex w-fit items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase border border-alu-blue/30 bg-alu-blue/5 text-alu-blue">
               O nama
             </span>
 
             {/* Heading */}
             <div>
-              <h2 className="text-5xl md:text-6xl font-black leading-[1.05] tracking-tight text-revolux-black">
-                Više od stolarije.
+              <h2 className="text-5xl md:text-6xl font-black leading-[1.05] tracking-tight text-alu-dark">
+                Više od ugradnje.
               </h2>
-              <h2 className="text-5xl md:text-6xl font-black leading-[1.05] tracking-tight text-revolux-blue mt-1">
-                Kreiramo ambijent.
+              <h2 className="text-5xl md:text-6xl font-black leading-[1.05] tracking-tight text-alu-blue mt-1">
+                Kreiramo prostor.
               </h2>
             </div>
 
             {/* Paragraphs */}
             <div className="space-y-4">
               <p className="text-gray-500 text-base leading-relaxed">
-                RevoluX nije samo proizvođač prozora i vrata. Mi smo tim stručnjaka
-                posvećen inovacijama, estetici i energetskoj efikasnosti. Naš cilj
-                je da vašem domu pružimo maksimalnu izolaciju uz besprijekoran
-                dizajn.
+                ALU LINE Systems je tim profesionalaca iz Srebrenika posvećen
+                ugradnji premium aluminijskih rješenja. Specijalizovani smo za
+                ograde, roletne i nadstrešnice koje kombinuju funkcionalnost,
+                sigurnost i moderan dizajn.
               </p>
               <p className="text-gray-500 text-base leading-relaxed">
-                Koristimo isključivo vrhunske materijale i najmoderniju tehnologiju
-                obrade, garantujući dugovječnost i otpornost u svim vremenskim
-                uslovima.
+                Koristimo isključivo kvalitetne aluminijske profile i savremene
+                tehnike montaže, garantujući dugovječnost i otpornost u svim
+                vremenskim uslovima.
               </p>
             </div>
 
@@ -96,11 +93,11 @@ export default function AboutSection() {
                   transition={{ delay: 0.4 + i * 0.1, duration: 0.6, ease: EASE }}
                   className="flex flex-col items-start gap-2"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-revolux-blue/8 border border-revolux-blue/15 flex items-center justify-center"
-                    style={{ background: "rgba(12,51,124,0.06)" }}>
-                    <Icon size={18} className="text-revolux-blue" />
+                  <div className="w-10 h-10 rounded-xl bg-alu-blue/8 border border-alu-blue/15 flex items-center justify-center"
+                    style={{ background: "rgba(20,60,95,0.06)" }}>
+                    <Icon size={18} className="text-alu-blue" />
                   </div>
-                  <span className="text-sm font-semibold text-revolux-black">{label}</span>
+                  <span className="text-sm font-semibold text-alu-dark">{label}</span>
                 </motion.div>
               ))}
             </div>
@@ -123,22 +120,22 @@ export default function AboutSection() {
               >
                 <Image
                   src="/images/o nama/preciznost.jpg"
-                  alt="Preciznost u svakom milimetru"
+                  alt="Precizna ugradnja aluminijskih ograda"
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 25vw, 300px"
                   style={{ objectFit: "cover" }}
                   className="transition-transform duration-500 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-revolux-black/30 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-alu-dark/30 via-transparent to-transparent" />
 
                 {/* Glass caption card */}
                 <div className="absolute bottom-4 left-4 right-4 backdrop-blur-md bg-white/80 border border-white/40 rounded-xl px-4 py-3 shadow-lg">
-                  <p className="text-revolux-black text-xs font-semibold leading-snug">
-                    Preciznost u svakom milimetru.
+                  <p className="text-alu-dark text-xs font-semibold leading-snug">
+                    Preciznost u svakom detalju.
                   </p>
                   <div className="flex items-center gap-1.5 mt-1.5">
-                    <div className="w-1.5 h-1.5 rounded-full bg-revolux-blue" />
-                    <span className="text-[10px] text-gray-400 font-medium tracking-wide">RevoluX Standard</span>
+                    <div className="w-1.5 h-1.5 rounded-full bg-alu-blue" />
+                    <span className="text-[10px] text-gray-400 font-medium tracking-wide">ALU LINE Standard</span>
                   </div>
                 </div>
               </motion.div>
@@ -151,14 +148,14 @@ export default function AboutSection() {
               >
                 <Image
                   src="/images/o nama/alu.jpg"
-                  alt="ALU sistemi"
+                  alt="Aluminijski profili"
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 25vw, 280px"
                   style={{ objectFit: "cover" }}
                   className="transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/80 backdrop-blur-sm border border-white/40 z-10">
-                  <span className="text-[10px] font-semibold text-revolux-blue tracking-widest uppercase">ALU</span>
+                  <span className="text-[10px] font-semibold text-alu-blue tracking-widest uppercase">OGRADE</span>
                 </div>
               </motion.div>
 
@@ -170,14 +167,14 @@ export default function AboutSection() {
               >
                 <Image
                   src="/images/o nama/pvc.jpg"
-                  alt="PVC sistemi"
+                  alt="Nadstrešnice i roletne"
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 25vw, 280px"
                   style={{ objectFit: "cover" }}
                   className="transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/80 backdrop-blur-sm border border-white/40 z-10">
-                  <span className="text-[10px] font-semibold text-revolux-blue tracking-widest uppercase">PVC</span>
+                  <span className="text-[10px] font-semibold text-alu-blue tracking-widest uppercase">ROLETNE</span>
                 </div>
               </motion.div>
             </div>
@@ -186,7 +183,7 @@ export default function AboutSection() {
             <div
               className="absolute -bottom-6 -right-6 w-32 h-32 opacity-20 pointer-events-none"
               style={{
-                backgroundImage: "radial-gradient(circle, #0C337C 1.5px, transparent 1.5px)",
+                backgroundImage: "radial-gradient(circle, #143c5f 1.5px, transparent 1.5px)",
                 backgroundSize: "14px 14px",
               }}
             />

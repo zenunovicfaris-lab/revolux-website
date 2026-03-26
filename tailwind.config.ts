@@ -11,12 +11,13 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
-        revolux: {
-          blue: "#0C337C",
-          black: "#0A0A0A",
-          gray: "#F8F9FA",
-          "blue-light": "#1a4a9e",
-          "blue-glow": "#0C337C33",
+        alu: {
+          blue: "#143c5f",
+          dark: "#0f1620",
+          gray: "#f8fafc",
+          light: "#1e5a8a",
+          text: "#556f7e",
+          glow: "#143c5f33",
         },
       },
       fontFamily: {
@@ -35,8 +36,8 @@ const config: Config = {
           "50%": { transform: "translateY(-12px)" },
         },
         glowPulse: {
-          "0%, 100%": { boxShadow: "0 0 10px #0C337C40" },
-          "50%": { boxShadow: "0 0 30px #0C337C80, 0 0 60px #0C337C40" },
+          "0%, 100%": { boxShadow: "0 0 10px #143c5f40" },
+          "50%": { boxShadow: "0 0 30px #143c5f80, 0 0 60px #143c5f40" },
         },
       },
       backdropBlur: {

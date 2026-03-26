@@ -10,24 +10,24 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "RevoluX | Premium PVC i ALU Stolarija Živinice",
+  title: "ALU LINE Systems | Aluminijske Ograde, Roletne & Nadstrešnice — Srebrenik",
   description:
-    "Vrhunska PVC i ALU stolarija koja kombinuje dizajn, izolaciju i trajnost. Vaš partner za prozore i vrata u Živinicama.",
+    "Profesionalna ugradnja aluminijskih ograda, roletni i nadstrešnica. Kvalitet, preciznost i moderan dizajn za vaš dom — Srebrenik, BiH.",
   keywords: [
-    "PVC stolarija",
-    "ALU stolarija",
-    "prozori",
-    "vrata",
-    "Živinice",
+    "aluminijske ograde",
+    "roletne",
+    "nadstrešnice",
+    "Srebrenik",
     "Bosnia",
-    "RevoluX",
-    "toplotna izolacija",
+    "ALU LINE Systems",
+    "balkonske ograde",
+    "dvorišne ograde",
   ],
-  authors: [{ name: "RevoluX d.o.o." }],
+  authors: [{ name: "ALU LINE Systems" }],
   openGraph: {
-    title: "RevoluX | Premium PVC i ALU Stolarija Živinice",
+    title: "ALU LINE Systems | Aluminijske Ograde, Roletne & Nadstrešnice",
     description:
-      "Vrhunska PVC i ALU stolarija koja kombinuje dizajn, izolaciju i trajnost.",
+      "Profesionalna ugradnja aluminijskih ograda, roletni i nadstrešnica. Kvalitet i moderan dizajn.",
     type: "website",
     locale: "bs_BA",
   },
@@ -40,7 +40,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="bs" className={outfit.variable}>
-      <body className="font-outfit antialiased bg-white text-revolux-black">
+      <body className="font-outfit antialiased bg-white text-alu-dark overflow-x-hidden">
         {children}
       </body>
     </html>
